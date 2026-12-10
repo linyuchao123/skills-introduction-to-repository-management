@@ -1,0 +1,12 @@
+# Core functionality - changes here should be rare!
+/src/app.py @linyuchao123
+/src/backend/database.py @linyuchao123
+
+# Documentation
+*.md @linyuchao123
+/docs/ @linyuchao123
+
+
+
+
+
